@@ -26,7 +26,7 @@ items.sort(key=lambda x: -x.get("puntuacion", 0))
 clips = []
 for x in items:
     estado["serie"] += 1
-    x["titulo"] = f"GTA 6 Secrets #{estado['serie']}: {x.pop('hook_title')}"
+    x["titulo"] = f"GTA 6: {x.pop('hook_title')}"  # estilo de los que mas pegan (sin "Secrets #N")
     clips.append(x)
 json.dump({"version": 2, "resumen": vid, "clips": clips},
           open(RAIZ / "planes_top" / f"top_plan_{vid}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)

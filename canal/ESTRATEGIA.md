@@ -44,3 +44,9 @@
 - Ningun video rompe: el techo esta en unas 500-600 visitas. El dato que falta es "Visto frente a deslizado" de cada Short.
 - Suscriptores: 3 de 6.586 visitas. Hay que convertir mas: series #N, CTA "part 2" y comentario fijado con pregunta.
 - Objetivo para 10M en 90 dias: unas 110k visitas al dia. Necesitamos un Short que explote; volumen + ganchos mas fuertes en el primer segundo.
+
+## Cambios 29 nov (techo de 1,2k)
+- Titulos: fuera "GTA 6 Secrets #N:". Ahora "GTA 6 cops ... CAPS" como los que mas pegan (GREY STARS, SPOT YOUR GUN, SWAT).
+- Shorts nuevos de 13-18 s, sin "Did you know", frase bomba en el segundo 0 y final que enlaza con el principio (bucle).
+- Video largo: 1 a la semana (domingo). Mas seguido repetiria clips y arriesga "contenido reutilizado".
+- Lista de reproduccion "GTA 6 Police Secrets" con todos los Shorts de policia.

@@ -28,7 +28,9 @@ VOZ = os.environ.get("VOZ", "en-US-AndrewNeural" if IDIOMA == "en" else "es-ES-A
 VELOCIDAD = int(os.environ.get("VELOCIDAD", "8"))      # % extra de velocidad de la voz (ritmo TikTok)
 VOL_ORIGINAL = os.environ.get("VOL_ORIGINAL", "0.6")   # volumen del audio original (baja solo cuando habla el narrador)
 FUENTE = os.environ.get("FUENTE", "Impact")            # fuente de subtitulos (Impact, Arial Black...)
-TITULO = os.environ.get("TITULO", "1") == "1"          # cartel con el gancho arriba los primeros segundos
+TITULO = os.environ.get("TITULO", "0") == "1"          # cartel con el gancho arriba los primeros segundos (apagado: solo subtitulos)
+CARTELES = os.environ.get("CARTELES", "0") == "1"      # palabras rojas sueltas (apagado: solo subtitulos)
+SUB_ALTURA = int(os.environ.get("SUB_ALTURA", "620"))  # distancia de los subtitulos al borde de abajo (px de 1920)
 FORMATO = os.environ.get("FORMATO", "lleno")           # lleno = gameplay a pantalla completa; barras = con fondo difuminado
 LOGO = os.environ.get("LOGO", "")                    # ruta a un PNG tuyo (marca de agua arriba)
 TAG = os.environ.get("TAG", "")                       # prefijo de planes/zips (top_ en clipper_top)
@@ -351,9 +353,9 @@ def cabecera():
             "[V4+ Styles]\nFormat: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,"
             "BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,"
             "Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding\n"
-            # subtitulos: letra gruesa en el centro, borde negro y sombra
+            # subtitulos: letra gruesa por debajo del centro (encima de los botones de Shorts), borde negro y sombra
             f"Style: Default,{FUENTE},128,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,0,0,0,0,"
-            "100,100,1,0,1,7,5,5,70,70,0,1\n"
+            f"100,100,1,0,1,7,5,2,70,70,{SUB_ALTURA},1\n"
             # cartel de arriba: texto negro sobre caja amarilla
             f"Style: Titulo,{FUENTE},74,&H00000000,&H00000000,&H0000D5FF,&H00000000,1,0,0,0,"
             "100,100,0,0,3,22,0,8,70,70,230,1\n"
@@ -383,7 +385,7 @@ def lineas_subs(pal, clave=frozenset()):
 def crear_ass(pal, total, gancho, out, clave=frozenset(), carteles=()):
     lineas = []
     usados = set()
-    for ct in carteles:
+    for ct in (carteles if CARTELES else ()):
         if ct.get("t") is not None:
             a = float(ct["t"])
             lineas.append(f"Dialogue: 1,{t_ass(a)},{t_ass(min(a + 2.5, total))},Cartel,,0,0,0,,"

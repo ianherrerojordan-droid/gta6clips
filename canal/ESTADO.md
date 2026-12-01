@@ -13,3 +13,4 @@ Actualizado: 26 nov 2026
 
 - 26 nov: plan 7AuuyNkhVSo (6 estrellas) listo: #14-#16, 1 dic 15/18/21h. Falta ZIP de O7jwkrC6MrQ (desguace). Luego: compilar_semana.bat (video largo).
 - 27 nov: brief endurecido (solo 8+, sistemas ocultos de policia primero). Siguientes fuentes: pDkQltxvBnY, 7QJWRNYq8qc. Reserva: iWrYrsVXTS0, Sv44VHQE0So.
+- 1 dic: 17 pendientes reordenados (secretos de policia primero), cada 2 h desde hoy hasta 2 dic 23:00. Shorts nuevos: solo subtitulos, mas abajo, 13-18 s. Fuentes siguientes: iWrYrsVXTS0, Sv44VHQE0So (reserva F50qqwcW3J4). Seguimos solo con Vice City Facts.

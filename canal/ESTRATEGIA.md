@@ -50,3 +50,9 @@
 - Shorts nuevos de 13-18 s, sin "Did you know", frase bomba en el segundo 0 y final que enlaza con el principio (bucle).
 - Video largo: 1 a la semana (domingo). Mas seguido repetiria clips y arriesga "contenido reutilizado".
 - Lista de reproduccion "GTA 6 Police Secrets" con todos los Shorts de policia.
+
+## Datos 1 dic (Excel 28 dias: 24.076 visitas, 63,7 h, 16 subs)
+- Cada Short saca 1.000-1.300 visitas el dia que sale y luego muere (20-40 al dia). Visitas del dia = Shorts subidos x ~1.000. Dia sin subir (25 nov) = 9 visitas.
+- La gente ve de media el 35% (7-10 s) y desliza. Unica excepcion: Military TRACKER, 69% visto, y por eso YouTube lo siguio empujando 3 dias (230 > 810 > 164).
+- Por que: bucle abierto. Promete algo al principio y la prueba llega al final. Nuevo brief: gancho en el segundo 0, prueba al final, nunca el premio en los 3 primeros segundos.
+- Peores: TASE (22%), AIR SUPPORT (24%), PIT/COP TRUCK/ENGINE (27%): ensenan la accion al principio y no queda nada que esperar.
